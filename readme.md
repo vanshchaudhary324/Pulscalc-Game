@@ -33,3 +33,5 @@ This game helps students and learners strengthen mental calculation ability in a
 ```bash
 npm install
 npm run dev
+
+DEMO LINK : https://pulscalcgame.netlify.app/
