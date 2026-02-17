@@ -28,7 +28,6 @@ This game helps students and learners strengthen mental calculation ability in a
 - React / Vite  
 
 ---
-
 ## ▶️ Run Locally
 
 ```bash
